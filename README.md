@@ -7,7 +7,7 @@
 
 ## 🚀 Key Projects
 
-### ⭐ [Identity Modulith](https://github.com/vmffotltka/Identity-Modulith) — 넥스프론 R&D 인턴 (2025.07 – 2026.02)
+### [Identity Modulith](https://github.com/vmffotltka/Identity-Modulith) — 넥스프론 R&D 인턴 (2025.07 – 2026.02)
 `Spring Boot` `Keycloak` `PostgreSQL` `SAML 2.0` `Modular Monolith`
 
 ---
