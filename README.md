@@ -32,16 +32,10 @@
 
 ---
 
-## 💎 Algorithm
-
-[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=vmffotltka)](https://solved.ac/vmffotltka)
-
----
-
-## 📊 GitHub Stats
+## 📊 Stats
 
 <div align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=vmffotltka&layout=compact&langs_count=6&theme=tokyonight" height="170" />
-  <img src="https://streak-stats.demolab.com?user=vmffotltka&theme=tokyonight" height="170" />
+  <a href="https://solved.ac/vmffotltka"><img src="http://mazassumnida.wtf/api/v2/generate_badge?boj=vmffotltka" width="31%" alt="Solved.ac Profile" /></a>
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=vmffotltka&layout=compact&langs_count=6&theme=tokyonight" width="27%" alt="Most Used Languages" />
+  <img src="https://streak-stats.demolab.com?user=vmffotltka&theme=tokyonight" width="38%" alt="GitHub Streak" />
 </div>
-
