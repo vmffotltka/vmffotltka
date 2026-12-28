@@ -1,5 +1,5 @@
 # 유현서 | Backend Engineer
-> 백엔드 재밌어요
+> 백엔드 재밌어요 알고리즘도 재밌어요 많이 배우고 있어요
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Notion-000000?style=flat-square&logo=notion&logoColor=white)](https://www.notion.so/Backend-Engineer-30b3699bed5e8004b63dc132ff4a3a73?source=copy_link)
 [![Blog](https://img.shields.io/badge/Blog-Velog-20C997?style=flat-square&logo=velog&logoColor=white)](https://velog.io/@vmffotltka)
